@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <ImageView
+            android:id="@+id/imgBanner"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/ic_banner"
+            android:contentDescription="Banner do hambúrguer"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="FAÇA SEU PEDIDO"
+            android:textSize="18sp"
+            android:textStyle="bold"/>
+
+        <EditText
+            android:id="@+id/editNome"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Digite seu nome"
+            android:minHeight="48dp" />
+
+        <TextView
+            style="@style/TituloPadrao"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Escolha os adicionais:"
+            android:layout_marginTop="20dp"/>
+
+        <CheckBox
+            android:id="@+id/checkQueijo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Queijo extra"/>
+
+        <CheckBox
+            android:id="@+id/checkBacon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Bacon"/>
+
+        <CheckBox
+            android:id="@+id/checkOvo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ovo"/>
+
+        <CheckBox
+            android:id="@+id/checkBatata"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Batata palha"/>
+
+        <TextView
+            style="@style/TituloPadrao"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Quantidade:"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp"/>
+
+
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <Button
+                android:id="@+id/btnMenos"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:text="-"/>
+
+            <TextView
+                style="@style/TituloPadrao"
+                android:id="@+id/textQuantidade"
+                android:layout_width="60dp"
+                android:layout_height="wrap_content"
+                android:text="0"
+                android:textSize="20sp"
+                android:gravity="center"
+                android:layout_margin="10dp"/>
+
+            <Button
+                android:id="@+id/btnMais"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:text="+"/>
+        </LinearLayout>
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Faça seu pedido"
+            style="@style/TituloPadrao"
+            android:layout_marginBottom="10dp"/>
+
+
+
+        <TextView
+            style="@style/TituloPadrao"
+            android:id="@+id/textPreco"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="R$ 0,00"
+            android:textSize="22sp"
+            android:textColor="#2E7D32"
+            android:textStyle="bold"/>
+
+
+        <Button
+            android:id="@+id/btnEnviar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="FAZER PEDIDO"
+            android:layout_marginTop="35dp"
+            android:backgroundTint="#FF5722"
+            android:textColor="#FFFFFF"/>
+
+
+
+
+
+
+    </LinearLayout>
+
+
+</ScrollView>
